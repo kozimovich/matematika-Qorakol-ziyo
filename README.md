@@ -1,0 +1,1 @@
+# matematika-Qorakol-ziyo
